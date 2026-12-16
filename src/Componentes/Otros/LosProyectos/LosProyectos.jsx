@@ -1,6 +1,7 @@
 import Proyectos from "../../Paginas/Proyectos";
 import {
   enlaceAplicacionCalculadoraPresupuestos,
+  enlaceGooglePlayCalculadoraPresupuestos,
   enlaceRepositorioCalculadoraPresupuestos,
 } from "../../../Datos/CalculadoraPresupuestos";
 
@@ -8,11 +9,12 @@ const proyectos = [
   {
     titulo: "Calculadora de presupuestos",
     imagen: "/Imagenes/CalculadoraPresupuestosIcono.png",
-    descripcion: "Aplicación web responsive creada para un profesional independiente del sector eléctrico. Sustituye una planilla de Excel por un flujo que organiza clientes y materiales, calcula presupuestos y genera una presentación profesional.",
+    descripcion: "Aplicación web y Android creada para un profesional independiente del sector eléctrico. Sustituye una planilla de Excel por un flujo que organiza clientes y materiales, calcula presupuestos y genera una presentación profesional.",
     tecnologias: ["Vue", "Quasar", "TypeScript", "Capacitor"],
     destacado: true,
     enlaces: [
-      { tipo: "web", etiqueta: "Abrir aplicación", url: enlaceAplicacionCalculadoraPresupuestos },
+      { tipo: "web", etiqueta: "Ver versión web", url: enlaceAplicacionCalculadoraPresupuestos },
+      { tipo: "googlePlay", etiqueta: "Google Play", url: enlaceGooglePlayCalculadoraPresupuestos },
       { tipo: "github", etiqueta: "Ver código", url: enlaceRepositorioCalculadoraPresupuestos },
     ],
   },

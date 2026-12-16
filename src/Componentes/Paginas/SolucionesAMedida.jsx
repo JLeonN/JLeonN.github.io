@@ -14,6 +14,7 @@ import {
 } from "react-icons/fa";
 import {
   enlaceAplicacionCalculadoraPresupuestos,
+  enlaceGooglePlayCalculadoraPresupuestos,
 } from "../../Datos/CalculadoraPresupuestos";
 import Nav from "../Nav/Nav";
 
@@ -147,12 +148,15 @@ function SolucionesAMedida() {
             y traslado, conservar cada presupuesto y generar su presentación final.
           </p>
           <p>
-            La solución ya fue entregada y actualmente se utiliza desde la web. La
-            versión Android está en preparación para llevar el mismo flujo al celular.
+            La solución ya fue entregada y está disponible tanto en la web como
+            en Android, para llevar el mismo flujo al celular.
           </p>
           <div className="enlaces-caso-soluciones-medida">
             <a className="enlace-caso-soluciones-medida" href={enlaceAplicacionCalculadoraPresupuestos} target="_blank" rel="noopener noreferrer">
-              Abrir aplicación <FaArrowRight />
+              Ver versión web <FaArrowRight />
+            </a>
+            <a className="enlace-caso-soluciones-medida" href={enlaceGooglePlayCalculadoraPresupuestos} target="_blank" rel="noopener noreferrer">
+              Descargar en Google Play <FaArrowRight />
             </a>
           </div>
         </div>
