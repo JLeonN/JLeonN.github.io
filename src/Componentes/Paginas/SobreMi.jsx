@@ -39,14 +39,13 @@ function SobreMi() {
           <article>
             <FaBrain aria-hidden="true" />
             <div>
-              <h3>IA con criterio humano</h3>
+              <h3>IA para aprender y compartir</h3>
               <p>
-                La inteligencia artificial no reemplaza a las personas: potencia
-                su experiencia, reduce tareas repetitivas y permite resolver
-                mejor los problemas. La uso profesionalmente para analizar,
-                crear, probar y mejorar soluciones.
+                Uso inteligencia artificial para analizar, aprender, crear y
+                mejorar soluciones. Me interesa acompañar a equipos, con o sin
+                experiencia previa, para que descubran cómo aplicarla a sus tareas.
               </p>
-              <p className="textoAprendizaje">Sigo profundizando en Vue, Quasar y n8n para crear aplicaciones y automatizaciones más conectadas y útiles.</p>
+              <p className="textoAprendizaje">Sigo aprendiendo sobre herramientas de IA, especialmente las de OpenAI, y también sobre Vue, Quasar y n8n. Quiero compartir ese aprendizaje y mantenerme actualizado junto al equipo.</p>
             </div>
           </article>
         </div>

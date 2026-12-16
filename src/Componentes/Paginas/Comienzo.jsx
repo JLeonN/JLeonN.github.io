@@ -7,16 +7,16 @@ function Comienzo() {
       <div className="resplandorPortada resplandorPortadaDos" />
       <div className="contenedorPrincipal contenidoPortada">
         <div className="presentacionPortada">
-          <p className="etiquetaPortada">Desarrollo interno y mejora continua</p>
+          <p className="etiquetaPortada">Desarrollo de software e inteligencia artificial</p>
           <h1>Jorge Leonardo <span>Núñez</span></h1>
           <p className="descripcionPortada">
-            Desarrollo y mejoro herramientas digitales a medida para empresas:
-            aplicaciones web, móviles, de escritorio y automatizaciones que
-            acompañan el trabajo real de cada equipo.
+            Busco integrarme a una empresa de tecnología para desarrollar
+            aplicaciones, aprender junto al equipo y crear soluciones útiles.
           </p>
           <p className="detallePortada">
-            Mi objetivo es integrarme al equipo, entender los procesos y aportar
-            mejoras constantes para que cada solución sea más útil con el tiempo.
+            También me interesa acompañar a equipos de otras empresas en el uso
+            práctico de la inteligencia artificial, ayudándolos a aprender y
+            descubrir cómo aplicarla en su trabajo.
           </p>
           <div className="accionesPortada">
             <a
@@ -38,8 +38,8 @@ function Comienzo() {
           <div className="formacion-ia-portada">
             <p>Formación continua en inteligencia artificial</p>
             <span>
-              Estudio y aplico IA para crear soluciones más útiles, automatizar
-              procesos y acompañar mejores decisiones.
+              Estudio y aplico IA para crear soluciones, compartir conocimientos
+              y acompañar a las personas en su aprendizaje.
             </span>
             <div className="certificados-ia-portada">
               <a href="/Documentos/CertificadoCursoIA.pdf" target="_blank" rel="noopener noreferrer">
@@ -54,10 +54,10 @@ function Comienzo() {
         <div className="marcoFotoPerfil">
           <div className="orbitaFoto" />
           <img src="/Imagenes/FotoPerfil.jpeg" alt="Jorge Leonardo Núñez" />
-          <p>Web · Móvil · Escritorio</p>
+          <p>Desarrollo · IA · Aprendizaje</p>
         </div>
       </div>
-      <a className="indicadorDesplazamiento" href="#servicios" aria-label="Ir a servicios">
+      <a className="indicadorDesplazamiento" href="#casoBitacora" aria-label="Ir al caso destacado">
         <span>Explorar</span>
         <FaArrowDown />
       </a>

@@ -9,9 +9,9 @@ function Estructura() {
   return (
     <main>
       <Comienzo />
-      <Servicios />
       <CasoBitacora />
       <LosProyectos />
+      <Servicios />
       <SobreMi />
       <Contacto />
     </main>

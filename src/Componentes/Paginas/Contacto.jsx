@@ -5,12 +5,13 @@ function Contacto() {
     <section id="contacto" className="seccionContacto">
       <div className="contenedorPrincipal contenidoContacto">
         <div>
-          <p className="etiquetaSeccion">¿Buscás mejorar procesos desde adentro?</p>
+          <p className="etiquetaSeccion">Hablemos de oportunidades</p>
           <h2>Conversemos sobre cómo puedo aportar a tu equipo</h2>
           <p>
-            Me interesa formar parte de un equipo, conocer sus desafíos y crear
-            mejoras sostenidas con aplicaciones, automatizaciones e IA aplicada
-            con criterio humano.
+            Busco incorporarme a una empresa de tecnología para desarrollar y
+            aprender en equipo. También me interesa formar parte de empresas de
+            otros sectores para acompañar y capacitar a sus personas en el uso
+            práctico de la inteligencia artificial.
           </p>
         </div>
         <div className="accionesContacto">

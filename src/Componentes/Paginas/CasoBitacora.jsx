@@ -2,7 +2,7 @@ import { FaArrowRight, FaBarcode, FaFileExcel, FaPeopleArrows } from "react-icon
 
 function CasoBitacora() {
   return (
-    <section className="seccionPrincipal seccionCasoBitacora">
+    <section id="casoBitacora" className="seccionPrincipal seccionCasoBitacora">
       <div className="contenedorPrincipal cuadriculaCasoBitacora">
         <div className="contenidoCasoBitacora">
           <p className="etiquetaSeccion">Caso real de mejora continua</p>

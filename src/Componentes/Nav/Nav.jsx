@@ -2,8 +2,8 @@ import { useState } from "react";
 import { FaBars, FaTimes } from "react-icons/fa";
 
 function Nav({ enlaces = [
-  { destino: "#servicios", texto: "Servicios" },
   { destino: "#proyectos", texto: "Proyectos" },
+  { destino: "#servicios", texto: "Cómo puedo aportar" },
   { destino: "#sobreMi", texto: "Sobre mí" },
   { destino: "#contacto", texto: "Contacto" },
 ], destinoInicio = "#inicio" }) {
