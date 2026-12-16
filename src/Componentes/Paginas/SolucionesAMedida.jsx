@@ -1,7 +1,6 @@
 import {
   FaArrowRight,
   FaCheckCircle,
-  FaDatabase,
   FaEnvelope,
   FaFacebookF,
   FaFilePdf,
@@ -16,58 +15,69 @@ import {
 import {
   enlaceAplicacionCalculadoraPresupuestos,
 } from "../../Datos/CalculadoraPresupuestos";
+import Nav from "../Nav/Nav";
 
-const mensajeWhatsApp = "Hola Leo. Vi tu página y tengo una tarea o proceso en mi negocio que creo que se podría simplificar o automatizar. Te cuento cómo lo hacemos actualmente:";
+const enlacesNavegacion = [
+  { destino: "#serviciosSoluciones", texto: "Servicios" },
+  { destino: "#casosReales", texto: "Casos reales" },
+  { destino: "#formacionSoluciones", texto: "Inteligencia artificial" },
+  { destino: "#contactoSoluciones", texto: "Contacto" },
+];
+
+const mensajeWhatsApp = "Hola Leo. Vi tu página y me gustaría conversar sobre una aplicación a medida o acompañamiento para usar inteligencia artificial. Te cuento lo que necesito:";
 const enlaceWhatsApp = `https://wa.me/59895747743?text=${encodeURIComponent(mensajeWhatsApp)}`;
 
 const servicios = [
   {
-    titulo: "Automatización de tareas",
-    descripcion: "Reduzco pasos repetitivos como copiar datos, preparar documentos, actualizar registros, enviar información o publicar contenido. Cuando aporta valor, también puedo integrar inteligencia artificial.",
-    icono: FaSyncAlt,
-  },
-  {
-    titulo: "Organización y conexión de información",
-    descripcion: "Ordeno información dispersa y conecto las herramientas que ya utilizás para evitar cargas duplicadas, búsquedas innecesarias y errores manuales.",
-    icono: FaDatabase,
-  },
-  {
-    titulo: "Herramientas hechas a medida",
-    descripcion: "Si una automatización no alcanza, desarrollo una aplicación, sistema web, herramienta de escritorio o panel específico para el proceso que necesitás mejorar.",
+    titulo: "Aplicaciones a medida",
+    descripcion: "Desarrollo aplicaciones web, Android y de escritorio para organizar información, facilitar tareas y acompañar la forma de trabajar de cada negocio.",
     icono: FaTools,
+  },
+  {
+    titulo: "Acompañamiento en inteligencia artificial",
+    descripcion: "Guío a personas y equipos, con o sin experiencia previa, para descubrir cómo usar la IA en sus tareas cotidianas y su trabajo. Trabajamos con herramientas como ChatGPT, Claude y Gemini, según cada necesidad.",
+    icono: FaLightbulb,
+  },
+  {
+    titulo: "Mejora de procesos",
+    descripcion: "Ayudo a ordenar información, conectar herramientas y simplificar tareas repetitivas. Cuando aporta valor, también incorporo automatizaciones.",
+    icono: FaSyncAlt,
   },
 ];
 
 const problemas = [
   "Información repartida entre papel, planillas y distintas herramientas.",
   "Datos que una persona debe copiar, revisar o preparar todos los días.",
-  "Procesos específicos que no encajan bien en una solución genérica.",
+  "Necesidades específicas que no encajan en una solución genérica.",
 ];
 
 const pasos = [
-  "Conversamos sobre cómo se realiza actualmente la tarea.",
-  "Identifico los pasos que generan demoras, errores o trabajo innecesario.",
-  "Propongo y construyo una primera solución simple y útil.",
-  "La probamos en el trabajo real y la mejoramos según los resultados.",
+  "Conversamos sobre tus necesidades y cómo trabajás actualmente.",
+  "Identifico oportunidades para simplificar tareas o aprovechar mejor la tecnología.",
+  "Propongo una solución o un acompañamiento adaptado a vos o a tu equipo.",
+  "Lo ponemos en práctica y lo ajustamos según la experiencia y los resultados.",
 ];
 
 function SolucionesAMedida() {
   return (
+    <>
+    <Nav enlaces={enlacesNavegacion} destinoInicio="#inicioSoluciones" />
     <main className="pagina-soluciones-medida">
-      <section className="portada-soluciones-medida">
+      <section id="inicioSoluciones" className="portada-soluciones-medida">
         <div>
           <p className="etiqueta-soluciones-medida">Soluciones para procesos reales</p>
           <p className="presentacion-personal-soluciones-medida">
-            Soy Leo, desarrollador de herramientas y automatizaciones a medida.
+            Soy Leo, desarrollador de aplicaciones y acompañante en el uso práctico de inteligencia artificial.
           </p>
-          <h1>¿Hay tareas repetitivas que te hacen perder tiempo todos los días?</h1>
+          <h1>¿Tu negocio necesita una herramienta que se adapte a su forma de trabajar?</h1>
           <p className="texto-portada-soluciones-medida">
-            Analizo cómo trabaja tu negocio y creo soluciones para reducir tareas
-            manuales, ordenar información y simplificar procesos.
+            Desarrollo aplicaciones web, Android y de escritorio a medida. También
+            acompaño a personas y equipos a descubrir cómo la inteligencia artificial
+            puede facilitar su trabajo y sus tareas cotidianas.
           </p>
           <div className="acciones-soluciones-medida">
             <a className="boton-soluciones-principal" href={enlaceWhatsApp} target="_blank" rel="noopener noreferrer">
-              Contame qué tarea te hace perder tiempo <FaWhatsapp />
+              Contame qué necesitás <FaWhatsapp />
             </a>
             <a className="boton-soluciones-secundario" href="#casosReales">
               Ver casos reales
@@ -95,7 +105,7 @@ function SolucionesAMedida() {
 
       <section className="seccion-soluciones-medida seccion-problemas-soluciones-medida">
         <p className="etiqueta-soluciones-medida">Punto de partida</p>
-        <h2>Una mejora empieza por detectar dónde se pierde tiempo.</h2>
+        <h2>Una mejora empieza por entender qué necesitás.</h2>
         <div className="grilla-problemas-soluciones-medida">
           {problemas.map((problema) => (
             <article key={problema}>
@@ -106,7 +116,7 @@ function SolucionesAMedida() {
         </div>
       </section>
 
-      <section className="seccion-soluciones-medida">
+      <section id="serviciosSoluciones" className="seccion-soluciones-medida">
         <p className="etiqueta-soluciones-medida">Cómo puedo ayudarte</p>
         <h2>Primero está el problema. La tecnología viene después.</h2>
         <div className="grilla-servicios-soluciones-medida">
@@ -193,16 +203,13 @@ function SolucionesAMedida() {
           <p className="etiqueta-soluciones-medida">Caso real · Precio Justo</p>
           <h2>Una aplicación conectada con su web y sus redes.</h2>
           <p>
-            Precio Justo necesitaba explicar claramente su propuesta y mantener
-            presencia en redes sin preparar y publicar manualmente cada contenido.
-            Desarrollé una landing y un flujo de automatización bajo demanda para
-            resolver el proceso completo.
+            Desarrollé Precio Justo, una aplicación web y Android para comparar
+            precios, escanear códigos de barras y hacer seguimiento de productos.
+            También creé una página web para presentar su propuesta.
           </p>
           <p>
-            Al ejecutarlo, el sistema prepara el texto y la imagen, publica en
-            Facebook, Instagram e Historias y envía a Discord un informe con el
-            resultado o los errores. No es necesario abrir ni operar las redes
-            manualmente.
+            Como complemento, incorporé un flujo que ayuda a preparar y publicar
+            contenido en redes sociales e informa el resultado de cada publicación.
           </p>
           <div className="enlaces-caso-soluciones-medida">
             <a className="enlace-caso-soluciones-medida" href="https://jleonn.github.io/PrecioJustoWeb/#/" target="_blank" rel="noopener noreferrer">
@@ -220,7 +227,7 @@ function SolucionesAMedida() {
           <img src="/Imagenes/PrecioJusto-Icono.png" alt="Aplicación Precio Justo" />
           <div>
             <span>Resultado</span>
-            <p>Landing y publicaciones conectadas en un único flujo, probado y actualmente utilizado en producción.</p>
+            <p>Una aplicación para comparar precios, acompañada por una web y herramientas para comunicar su propuesta.</p>
           </div>
         </div>
       </section>
@@ -250,14 +257,16 @@ function SolucionesAMedida() {
         </div>
       </section>
 
-      <section className="formacion-profesional-soluciones-medida">
+      <section id="formacionSoluciones" className="formacion-profesional-soluciones-medida">
         <div>
-          <p className="etiqueta-soluciones-medida">Formación profesional</p>
-          <h2>Aprendizaje continuo aplicado a problemas reales.</h2>
+          <p className="etiqueta-soluciones-medida">Acompañamiento y formación</p>
+          <h2>Inteligencia artificial para tus necesidades reales.</h2>
           <p>
-            Complemento mi experiencia práctica con formación en inteligencia
-            artificial y desarrollo de soluciones. Utilizo estas herramientas
-            solamente cuando aportan valor al proceso.
+            Te acompaño a explorar cómo la IA puede ayudarte a aprender, organizarte,
+            resolver tareas o trabajar con mayor facilidad. Adaptamos el acompañamiento
+            a tu experiencia y tus objetivos, tanto si venís por tu cuenta como si
+            formás parte de un equipo. Mi mayor experiencia está en las herramientas
+            de OpenAI; también conozco Claude y Gemini.
           </p>
         </div>
         <div className="certificados-ia-soluciones-medida">
@@ -272,9 +281,9 @@ function SolucionesAMedida() {
 
       <section id="contactoSoluciones" className="contacto-soluciones-medida">
         <div>
-          <p className="etiqueta-soluciones-medida">Hablemos del problema</p>
-          <h2>¿Hay una tarea que hoy te hace perder tiempo?</h2>
-          <p>Contame cómo la realizás actualmente y vemos si existe una forma práctica de simplificarla.</p>
+          <p className="etiqueta-soluciones-medida">Hablemos de tu idea</p>
+          <h2>¿Qué te gustaría crear o aprender?</h2>
+          <p>Contame qué necesitás y conversemos sobre cómo una aplicación o la inteligencia artificial pueden ayudarte.</p>
         </div>
         <div className="acciones-contacto-soluciones-medida">
           <a href={enlaceWhatsApp} target="_blank" rel="noopener noreferrer"><FaWhatsapp /> Contame por WhatsApp</a>
@@ -288,6 +297,7 @@ function SolucionesAMedida() {
         <span>Problemas reales. Soluciones prácticas y hechas a medida.</span>
       </footer>
     </main>
+    </>
   );
 }
 

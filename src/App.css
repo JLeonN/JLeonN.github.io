@@ -1306,6 +1306,9 @@ body {
 .pagina-soluciones-medida * {
   width: auto;
 }
+.pagina-soluciones-medida [id] {
+  scroll-margin-top: 90px;
+}
 .portada-soluciones-medida,
 .seccion-soluciones-medida,
 .mantenimiento-soluciones-medida,
@@ -1329,6 +1332,7 @@ body {
   gap: clamp(36px, 8vw, 110px);
   align-items: center;
   min-height: 590px;
+  padding: 120px 0 80px;
 }
 .etiqueta-soluciones-medida {
   margin: 0 0 16px;
@@ -1682,7 +1686,7 @@ body {
   .caso-real-soluciones-medida,
   .formacion-profesional-soluciones-medida,
   .contacto-soluciones-medida { grid-template-columns: 1fr; }
-  .portada-soluciones-medida { min-height: auto; padding: 84px 0; }
+  .portada-soluciones-medida { min-height: auto; padding: 104px 0 64px; }
   .grilla-problemas-soluciones-medida,
   .grilla-servicios-soluciones-medida,
   .seccion-proceso-soluciones-medida ol { grid-template-columns: 1fr; }
